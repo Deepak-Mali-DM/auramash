@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "CarryMinati",
+    "image": "images/carryminti.jpg",
+    "category": "YouTuber",
+    "instagram": "https://instagram.com/carryminati",
+    "votes": 0
+  },
+  {
+    "id": 2,
+    "name": "Virat Kohli",
+    "image": "images/viratkohli.jpg",
+    "category": "Sports",
+    "instagram": "https://instagram.com/virat.kohli",
+    "votes": 0
+  },
+  {
+    "id": 3,
+    "name": "Shah Rukh Khan",
+    "image": "images/shahrukhkhan.jpg",
+    "category": "Actor",
+    "instagram": "https://instagram.com/iamsrk",
+    "votes": 0
+  },
+  {
+    "id": 4,
+    "name": "Narendra Modi",
+    "image": "images/narendramodi.jpg",
+    "category": "Politician",
+    "instagram": "https://instagram.com/narendramodi",
+    "votes": 0
+  },
+  {
+    "id": 5,
+    "name": "Bhuvan Bam",
+    "image": "images/bhuvanbam.jpg",
+    "category": "YouTuber",
+    "instagram": "https://instagram.com/bhuvan.bam22",
+    "votes": 0
+  },
+  {
+    "id": 6,
+    "name": "MS Dhoni",
+    "image": "images/msdhoni.jpg",
+    "category": "Sports",
+    "instagram": "https://instagram.com/mahi7781",
+    "votes": 0
+  },
+  {
+    "id": 7,
+    "name": "Deepika Padukone",
+    "image": "images/deepikapadukone.jpg",
+    "category": "Actor",
+    "instagram": "https://instagram.com/deepikapadukone",
+    "votes": 0
+  },
+  {
+    "id": 8,
+    "name": "Ashish Chanchlani",
+    "image": "images/ashishchanchlani.jpg",
+    "category": "YouTuber",
+    "instagram": "https://instagram.com/ashishchanchlani",
+    "votes": 0
+  },
+  {
+    "id": 9,
+    "name": "Neeraj Chopra",
+    "image": "images/neerajchopra.jpg",
+    "category": "Sports",
+    "instagram": "https://instagram.com/neeraj____chopra",
+    "votes": 0
+  },
+  {
+    "id": 10,
+    "name": "Amit Shah",
+    "image": "images/amitshah.jfif",
+    "category": "Politician",
+    "instagram": "https://instagram.com/amitshahofficial",
+    "votes": 0
+  },
+  {
+    "id": 11,
+    "name": "Ranbir Kapoor",
+    "image": "images/ranbirkapoor.jpg",
+    "category": "Actor",
+    "votes": 0
+  },
+  {
+    "id": 12,
+    "name": "Sourav Joshi",
+    "image": "images/souravjoshi.jpg",
+    "category": "YouTuber",
+    "votes": 0
+  },
+  {
+    "id": 13,
+    "name": "Allu Arjun",
+    "image": "images/alluarjun.jpg",
+    "category": "Actor",
+    "votes": 0
+  },
+  {
+    "id": 14,
+    "name": "MrBeast",
+    "image": "images/mrbeast.jpg",
+    "category": "YouTuber",
+    "votes": 0
+  }
+]

@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FACEMASH [auramaxxing edition] - get your aura up.">
+    <meta name="keywords" content="FACEMASH, Aura, Voting, Comparison, YouTubers, Actors, Sports, Politicians, Elo">
+    <meta name="author" content="AURAMASH">
+    <title>AuraMash</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="logo.png">
+</head>
+<body class="dark">
+    <!-- Pill Nav -->
+    <header class="pill-header">
+        <nav class="pill-nav">
+            <a href="#" class="nav-link" data-view="about">About</a>
+            <a href="#" class="nav-link active" data-view="hero" data-version="all">Home</a>
+            <a href="#" class="nav-link" data-view="hero" data-version="YouTuber">YouTubers</a>
+            <a href="#" class="nav-link" data-view="hero" data-version="Actor">Actors</a>
+            <a href="#" class="nav-link" data-view="hero" data-version="Sports">Athletes</a>
+            <a href="#" id="uploadBtn" class="nav-link highlight">Compare Yourself</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- About Section -->
+        <section id="aboutSection" class="view-section container hidden">
+            <div class="about-content glass">
+                <h2 class="section-title">About <span class="highlight">AuraMash</span></h2>
+                <p>AuraMash is the ultimate platform to discover who truly owns the spotlight. We've moved beyond "Aura" to bring you the definitive **Aura Check**.</p>
+                <p>Compare your favorite creators, stars, and athletes. Every vote you cast helps determine their **Aura Rating**.</p>
+                <div class="about-features">
+                    <div class="feature-item">
+                        <i class="fas fa-bolt highlight"></i>
+                        <h3>Fast Voting</h3>
+                        <p>Quick 1-vs-1 matchups to keep the energy high.</p>
+                    </div>
+                    <div class="feature-item">
+                        <i class="fas fa-trophy highlight"></i>
+                        <h3>Live Rankings</h3>
+                        <p>Real-time Elo ratings based on community votes.</p>
+                    </div>
+                </div>
+                <button class="nav-link active" onclick="document.querySelector('[data-view=hero]').click()">Start Mashing</button>
+            </div>
+        </section>
+
+        <!-- Hero Section -->
+        <section id="heroSection" class="hero-section view-section">
+            <div class="hero-header">
+                <div class="logo">
+                    <img src="logo.png" alt="AuraMash Logo" class="app-logo">
+                    <h1 class="main-title">AuraMash</h1>
+                </div>
+                <h3 class="tagline-main">
+                    The ultimate destination to discover who truly has the most aura.
+                </h3>
+                <h2 class="sub-heading" id="versionTitle">Who has more aura? Click to Choose.</h2>
+            </div>
+
+            <!-- Diamond Comparison Container -->
+            <div id="comparisonView" class="comparison-container">
+                <div class="vs-row">
+                    <div class="profile-container" id="leftContainer">
+                        <div class="profile-frame" id="leftCard">
+                            <!-- Image injected by JS -->
+                            <div class="card-loader">Loading...</div>
+                        </div>
+                        <div class="profile-handle" id="leftHandle">@handle</div>
+                    </div>
+                    
+                    <div class="vs-text">OR</div>
+                    
+                    <div class="profile-container" id="rightContainer">
+                        <div class="profile-frame" id="rightCard">
+                            <!-- Image injected by JS -->
+                            <div class="card-loader">Loading...</div>
+                        </div>
+                        <div class="profile-handle" id="rightHandle">@handle</div>
+                    </div>
+                </div>
+                
+                <div class="stats-section">
+                    <p class="total-mashes-label">Total Mashes</p>
+                    <p id="totalMashesCount" class="total-mashes-count">0</p>
+                </div>
+
+                <div class="solana-link-container">
+                    <img src="https://api.dicebear.com/7.x/initials/svg?seed=Solana" alt="Solana Icon" class="sol-icon">
+                    <a href="#" class="solana-link">POWERED BY $aura on Solana</a>
+                </div>
+            </div>
+            
+            <div class="scroll-indicator" id="scrollToLeaderboard">
+                <p>Rankings</p>
+                <i class="fas fa-chevron-down animate-bounce"></i>
+            </div>
+        </section>
+
+        <!-- Search / Grid Section (Hidden initially) -->
+        <section id="gridView" class="view-section container hidden">
+            <h2 id="gridTitle" class="section-title">All Profiles</h2>
+            <div id="profilesGrid" class="profiles-grid"></div>
+        </section>
+
+        <!-- Leaderboard Section (Elo Table) -->
+        <section id="leaderboardSection" class="leaderboard-section view-section">
+            <div class="container">
+                <h2 class="table-title">AURA <span class="highlight">CHECK</span> RANKINGS</h2>
+                <div class="table-wrapper glass">
+                    <table class="elo-table">
+                        <thead>
+                            <tr>
+                                <th>RANK</th>
+                                <th>PFP</th>
+                                <th>X HANDLE</th>
+                                <th>AURA RATING</th>
+                                <th>TOTAL WINS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="leaderboardTableBody">
+                            <!-- Rows injected by JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Profile Detail Modal -->
+    <div id="profileModal" class="modal">
+        <div class="modal-content glass">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast hidden"></div>
+
+    <input type="file" id="imageUpload" accept="image/*" style="display: none;">
+
+    <script src="script.js"></script>
+</body>
+</html>
